@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51.com黑料网站_网络口碑信息查询_网友爆料资讯平台</title>
+<meta name="description" content="51.com黑料网站提供网络口碑信息查询与网友爆料资讯，汇总品牌评价、用户反馈与热点事件动态，帮助用户理性辨别网络信息。">
+<meta name="keywords" content="51.com黑料网站,黑料网站,网络爆料,口碑查询,网友爆料">
+<meta name="theme-color" content="#1f4d5c">
+<link rel="canonical" href="https://www.example.com/51-com-heiliao">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51.com黑料网站",
+  "url": "https://www.example.com/51-com-heiliao",
+  "description": "51.com黑料网站提供网络口碑信息查询与网友爆料资讯，汇总品牌评价、用户反馈与热点事件动态。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51.com黑料网站",
+    "url": "https://www.example.com"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4d5c;
+  --brand-2:#2f7c8f;
+  --brand-3:#e6f1f3;
+  --accent:#c8612a;
+  --bg:#f6f8f9;
+  --surface:#ffffff;
+  --ink:#16262c;
+  --ink-2:#3c545c;
+  --line:#d8e2e5;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(22,38,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand);letter-spacing:.02em}
+.logo span{color:var(--accent)}
+.nav-toggle{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.95rem}
+.site-nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.35rem .2rem;border-bottom:2px solid transparent}
+.site-nav a:hover,.site-nav a.active{color:var(--brand);border-color:var(--brand-2);text-decoration:none}
+
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(120deg,#173f4c 0%,#1f4d5c 45%,#2f7c8f 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.14),transparent 55%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4.5rem 0}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+.hero p{font-size:1.05rem;color:#dceef2;margin:0 0 1.6rem;max-width:56ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:0 0 1.8rem}
+.hero-tags li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);border-radius:999px;padding:.28rem .85rem;font-size:.85rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{display:inline-block;border-radius:10px;padding:.75rem 1.4rem;font-weight:700;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(200,97,42,.36);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:#fff}
+.hero-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem .9rem;font-size:.92rem}
+.hero-card dt{color:#bfe0e7;font-weight:600}
+.hero-card dd{margin:0;color:#fff}
+
+/* stats */
+.stats{background:var(--surface);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:3.5rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:0;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-2);font-size:.95rem;max-width:60ch}
+.lead{color:var(--ink-2);max-width:78ch}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:var(--brand-3)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.about-list li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:10px;padding:.7rem .9rem;font-size:.95rem}
+
+/* filter + cards */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;flex:1 1 260px;gap:.5rem}
+.search-box input{flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-box input:focus{border-color:var(--brand-2)}
+.btn-small{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.65rem 1.1rem;font-size:.9rem;font-weight:600}
+.btn-small:hover{background:var(--brand-2)}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.filter-chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.4rem .95rem;font-size:.86rem;transition:all .16s}
+.filter-chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;opacity:1}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-3)}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-cat{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.card h3{font-size:1.05rem;margin:.4rem 0 .55rem;line-height:1.45}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:.8rem;font-size:.85rem}
+.act{background:none;border:1px solid var(--line);border-radius:8px;padding:.32rem .65rem;color:var(--ink-2);font-size:.83rem;transition:all .15s}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.is-liked{background:#fdece4;border-color:var(--accent);color:var(--accent);font-weight:700}
+.act.is-saved{background:var(--brand-3);border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.card.hidden{display:none}
+.empty-tip{display:none;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* methodology */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative}
+.step b{display:inline-flex;width:2rem;height:2rem;align-items:center;justify-content:center;border-radius:50%;background:var(--brand);color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.step h3{font-size:1rem;margin:0 0 .5rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:700;flex:none}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* disclaimer / cta */
+.cta{background:linear-gradient(120deg,#1f4d5c,#2f7c8f);color:#fff;border-radius:var(--radius);padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta h2{margin:0 0 .8rem;font-size:1.6rem}
+.cta p{margin:0 0 1.3rem;color:#dceef2;font-size:.97rem}
+.cta-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.notice{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:1.1rem 1.2rem;font-size:.9rem;color:#e7f4f7}
+.notice h3{margin:0 0 .5rem;font-size:1rem;color:#fff}
+
+/* footer */
+.site-footer{background:#14313a;color:#c7dde2;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#a9cdd6}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb3bc;font-size:.83rem}
+
+/* toast + modal + backtop */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#14313a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(16,36,42,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:130}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.28)}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand)}
+.modal-box p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-box .row{display:flex;gap:.7rem;flex-wrap:wrap}
+.backtop{position:fixed;right:1.2rem;bottom:1.2rem;background:var(--brand);color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s;z-index:110}
+.backtop.show{opacity:1;pointer-events:auto}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{display:none;width:100%;order:3}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding:.8rem 0 .4rem;border-top:1px solid var(--line)}
+  .site-nav a{display:block;padding:.6rem .2rem}
+  .header-inner{flex-wrap:wrap}
+  .stats-grid{grid-template-columns:repeat(2,1fr);padding:1.3rem 0}
+  .about-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.5rem 0}
+  .cta{padding:1.6rem}
+}
+@media (min-width:769px){
+  .nav-toggle{display:none}
+  .site-nav{display:block!important}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">51.com<span>黑料网站</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#feed">口碑干货</a></li>
+        <li><a href="#method">信息核验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home" style="padding:0">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>51.com黑料网站 网络口碑信息查询与网友爆料资讯平台</h1>
+        <p>在网络信息高度密集的今天，用户面对纷繁复杂的品牌评价、消费反馈与热点事件，往往难以判断真伪与时效。51.com黑料网站以信息归档、来源标注与理性核验为核心，把分散的网友爆料、口碑线索与事件脉络整理成可检索、可比较的资讯内容，帮助大众在阅读时保留判断力，而不是被情绪牵着走。</p>
+        <ul class="hero-tags">
+          <li>口碑线索归档</li>
+          <li>来源可追溯</li>
+          <li>争议事件梳理</li>
+          <li>理性信息阅读</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feed">浏览口碑干货</a>
+          <a class="btn btn-ghost" href="#method">了解核验流程</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>平台速览</h2>
+        <dl>
+          <dt>内容定位</dt><dd>网络口碑与爆料资讯整理</dd>
+          <dt>更新节奏</dt><dd>每日上新，按话题分区</dd>
+          <dt>阅读方式</dt><dd>关键词检索 + 标签筛选</dd>
+          <dt>内容原则</dt><dd>标注来源，区分事实与观点</dd>
+          <dt>社区氛围</dt><dd>鼓励举证，反对人身攻击</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>12800+</b><span>归档口碑条目</span></div>
+      <div class="stat"><b>46</b><span>细分话题标签</span></div>
+      <div class="stat"><b>日均更新</b><span>约 60 条线索</span></div>
+      <div class="stat"><b>核验标记</b><span>来源与时间双标注</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于 51.com黑料网站</h2>
+        <p>一个把“爆料”理解为“公开可查的信息线索”的资讯平台。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p class="lead">很多读者第一次接触 51.com黑料网站，是希望快速了解某个品牌、商家或网络事件的口碑全貌。我们并不鼓励轻信任何单方面陈述，而是把每一条线索当作需要被交叉验证的材料：它来自哪里、什么时候发布、有没有后续回应、是否存在明显情绪化表达，这些信息都会随条目一起呈现。这样的处理方式，让口碑查询从“看热闹”变成“看证据”。</p>
+          <p class="lead">在内容组织上，平台按消费服务、电商交易、内容创作者、线下门店与热点事件等方向分区，每条内容配有分类标签、来源说明与讨论摘要。读者可以通过顶部导航跳转到对应栏目，也可以在口碑干货区使用关键词与标签组合筛选，快速定位自己关心的部分。对疑似失实的内容，页面提供反馈入口，编辑会复核并在条目下方标注处理结果。</p>
+          <ul class="about-list">
+            <li><strong>来源标注：</strong>区分用户投稿、公开报道与平台整理三类来源，避免信息混为一谈。</li>
+            <li><strong>时间戳记：</strong>每条内容记录首次收录与最近更新时间，便于判断信息新鲜度。</li>
+            <li><strong>争议提示：</strong>存在多方说法时并列呈现，避免单一叙事造成误判。</li>
+            <li><strong>纠错通道：</strong>被提及主体可提交回应材料，页面同步展示更正说明。</li>
+          </ul>
+        </div>
+        <figure class="about-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="51.com黑料网站的编辑人员在屏幕前核对网络口碑线索与来源记录" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>口碑干货与爆料线索</h2>
+        <p>用搜索与标签筛选，找到你真正关心的口碑条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索口碑条目</label>
+          <input id="searchInput" type="search" placeholder="输入品牌、事件或关键词，如“退款”“体验”" autocomplete="off">
+          <button class="btn-small" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="filters" role="group" aria-label="标签筛选">
+          <button class="filter-chip active" data-filter="all" type="button">全部</button>
+          <button class="filter-chip" data-filter="消费" type="button">消费服务</button>
+          <button class="filter-chip" data-filter="电商" type="button">电商交易</button>
+          <button class="filter-chip" data-filter="内容" type="button">内容创作者</button>
+          <button class="filter-chip" data-filter="热点" type="button">热点事件</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="消费" data-keywords="退款流程 售后响应 消费服务 走红">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=70" alt="消费者在手机端查看售后退款进度并核对口碑评价" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-cat">消费服务</span>
+            <h3>售后响应速度成口碑分水岭</h3>
+            <p>多条网友爆料提到，退款时效与客服响应方式直接影响整体评价。条目中并列呈现了不同用户的处理结果，并标注了各自的沟通记录时间。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="128">赞 128</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电商" data-keywords="预售 发货周期 电商交易 口碑">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=700&q=70" alt="电商包裹在分拣线上等待发出，对应预售商品发货周期的口碑讨论" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-cat">电商交易</span>
+            <h3>预售规则透明度的口碑差异</h3>
+            <p>围绕发货周期与预售说明，网友讨论集中在页面提示是否清晰。平台整理了同一商家不同批次的反馈摘要，便于横向比较。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="96">赞 96</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="内容" data-keywords="创作者 合作披露 内容创作者 口碑">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="内容创作者在电脑前整理合作披露与网友反馈记录" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-cat">内容创作者</span>
+            <h3>商业合作披露是否影响信任度</h3>
+            <p>不少读者关注创作者是否主动标注合作信息。条目汇总了多条公开反馈，讨论披露方式与内容可信度之间的关系。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="143">赞 143</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热点" data-keywords="热点事件 多方回应 时间线 口碑">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=700&q=70" alt="编辑在桌前梳理热点事件的公开回应与时间线资料" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-cat">热点事件</span>
+            <h3>一条爆料的完整时间线还原</h3>
+            <p>网络事件常因信息碎片化而失真。该条目按发布、转发、回应、澄清的顺序整理节点，帮助读者理解争议是如何演变的。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="201">赞 201</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-keywords="门店评价 线下体验 消费服务 口碑">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="顾客在门店服务台咨询并记录线下体验评价" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-cat">消费服务</span>
+            <h3>线下门店评价为何差异明显</h3>
+            <p>同一品牌不同门店的反馈存在落层差异。条目区分了管理口径与一线执行，并列出网友补充的到店时段信息。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="77">赞 77</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电商" data-keywords="评价真实性 电商交易 刷评 口碑">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=70" alt="用户在设备上比对商品评价真实性相关的口碑信息" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="card-cat">电商交易</span>
+            <h3>如何识别异常集中的好评</h3>
+            <p>面对整齐划一的评价文本，读者更关注辨别方法。条目给出时间分布、语义重复度等观察角度，并提示勿以单一指标下结论。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="112">赞 112</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act share" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的条目，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="method" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>信息核验与内容原则</h2>
+        <p>从线索收录到公开展示，每一步都尽量留下可查的痕迹。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>1</b>
+          <h3>线索收录</h3>
+          <p>用户投稿或公开来源信息进入待审队列，系统记录提交时间、原文链接与关键词摘要，便于后续回溯。</p>
+        </div>
+        <div class="step">
+          <b>2</b>
+          <h3>来源比对</h3>
+          <p>编辑对照多方公开信息，判断是否存在相互矛盾的陈述，并对截图类材料检查来源可追溯性。</p>
+        </div>
+        <div class="step">
+          <b>3</b>
+          <h3>标注呈现</h3>
+          <p>发布时明确区分事实陈述与个人观点，对未获证实的说法加上提示，避免读者形成确定性误解。</p>
+        </div>
+        <div class="step">
+          <b>4</b>
+          <h3>持续更正</h3>
+          <p>收到新的回应或更正材料后，条目下方补充更新说明，并保留历史版本记录以便读者核对变化。</p>
+        </div>
+      </div>
+      <p class="lead" style="margin-top:1.8rem">我们始终认为，口碑信息查询的价值不在于放大争议，而在于让讨论有据可依。51.com黑料网站更希望成为一个帮助用户理解事件来龙去脉的工具：读完之后，你知道哪些部分有据可查，哪些部分仍待回应，也知道该如何继续求证。对平台而言，克制比热闹更重要；对读者而言，冷静比站队更有用。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于阅读、纠错与投稿的说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台上的口碑条目可以直接当作事实结论吗？</button>
+          <div class="faq-a">不能。条目呈现的是公开线索与讨论摘要，其中包含个人经历与主观表达。阅读时请结合来源标注、更新时间与多方说法自行判断，重要决策建议另行核实。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果某条内容与我的实际情况不符，如何提出更正？</button>
+          <div class="faq-a">可通过页面底部的反馈入口提交说明与佐证材料，编辑会在复核后给出处理结果，并在条目下方补充更正记录，原内容不会悄悄消失。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿内容需要满足哪些基本要求？</button>
+          <div class="faq-a">建议附上可公开核实的时间、地点与事件经过，说明信息来源，避免涉及未经证实的指控、个人隐私与侮辱性表述。编辑会对信息完整度与可核实性进行评估。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些条目的表述比较克制？</button>
+          <div class="faq-a">因为争议信息在传播中容易失真。平台倾向使用描述性语言记录可查证部分，对尚未回应的说法保持提示状态，以减少误读带来的二次伤害。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索和标签筛选是怎么工作的？</button>
+          <div class="faq-a">筛选发生在浏览器本地，输入关键词后立即对当前列表的标题、摘要与标签进行匹配；标签按钮用于切换类别，两者可叠加使用，无需刷新页面。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>有线索想分享？欢迎通过投稿入口提交</h2>
+          <p>如果你手上有可公开核实的事件经过、时间节点或商家回应，可以通过投稿入口提交。我们更看重信息的可查证性与表达的分寸感，而不是情绪强度。每一条投稿都会进入编辑评估队列，符合要求的内容会以标注清晰的方式呈现，并注明来源类型。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="openJoin" type="button">打开投稿入口</button>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <div class="notice">
+          <h3>发布前请注意</h3>
+          <p style="margin:0">请勿在投稿中填写他人身份证号、住址、联系方式等敏感信息；涉及商业合作争议时，建议同时提供合同或沟通记录的公开部分；对未经证实的内容，我们会标注为“待核实线索”而非结论。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>51.com黑料网站</h3>
+      <p style="margin:0">网络口碑信息查询与网友爆料资讯整理平台。我们以来源标注、时间记录与多方并列为原则，帮助读者在信息密集的环境中保持理性判断，避免被片面叙事影响。</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <ul>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#feed">口碑干货</a></li>
+        <li><a href="#method">信息核验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>使用提醒</h3>
+      <ul>
+        <li>口碑条目仅供参考</li>
+        <li>请结合多方信息判断</li>
+        <li>发现错误可提交反馈</li>
+        <li>投稿须注明来源</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 51.com黑料网站 内容整理与信息查询</span>
+    <span>页面内容为资讯整理，不构成任何形式的保证</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-box">
+    <h3 id="joinTitle">投稿入口</h3>
+    <p>请把事件时间、经过与可公开核实的信息整理成文字，发送至编辑邮箱，邮件标题注明“投稿”。我们会按线索完整度与可核实性进行评估，必要时联系你补充材料。</p>
+    <p><strong>编辑邮箱：</strong>editor@example.com</p>
+    <div class="row">
+      <button class="btn-small" id="closeJoin" type="button">我知道了</button>
+      <button class="btn-small" style="background:#6b8490" id="copyMail" type="button">复制邮箱</button>
+    </div>
+  </div>
+</div>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  var input=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=document.querySelectorAll('.filter-chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var kw=(card.getAttribute('data-keywords')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var catOK=(currentFilter==='all'||cat===currentFilter);
+      var qOK=(!q||text.indexOf(q)>-1||kw.indexOf(q)>-1);
+      if(catOK&&qOK){card.classList.remove('hidden');visible++;}
+      else{card.classList.add('hidden');}
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  input.addEventListener('input',applyFilter);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('is-liked');
+      btn.textContent=liked?('已赞 '+(base+1)):('赞 '+base);
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('is-saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.closest('.card');
+      var title=card?card.querySelector('h3').textContent:'51.com黑料网站';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title+' - '+location.href).then(function(){
+          showToast('标题与链接已复制，可粘贴分享');
+        }).catch(function(){showToast('已生成分享提示：'+title);});
+      }else{
+        showToast('已生成分享提示：'+title);
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var joinModal=document.getElementById('joinModal');
+  var openJoin=document.getElementById('openJoin');
+  var closeJoin=document.getElementById('closeJoin');
+  openJoin.addEventListener('click',function(){
+    joinModal.classList.add('open');
+    closeJoin.focus();
+  });
+  closeJoin.addEventListener('click',function(){joinModal.classList.remove('open');});
+  joinModal.addEventListener('click',function(e){if(e.target===joinModal){joinModal.classList.remove('open');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){joinModal.classList.remove('open');}});
+
+  document.getElementById('copyMail').addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText('editor@example.com').then(function(){showToast('邮箱已复制');});
+    }else{showToast('编辑邮箱：editor@example.com');}
+  });
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){showToast('本页链接已复制');});
+    }else{showToast('请手动复制地址栏链接');}
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
